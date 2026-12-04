@@ -84,6 +84,8 @@ This section includes some time-series software for anomaly detection-related ta
 
 ## Benchmark Datasets
 
+- 2026 AutoBus Data's [AutoBus-12V](https://github.com/651Shadow/autobus-12v-benchmark)
+> Real-world 12V automotive electrical bus and microcontroller sensor fault telemetry benchmark (ESP32 12-bit ADC, INA219 over I2C, dual ACS712-30A Hall current sensors, analog thermal probe). Includes a free 1,000-row public Parquet/CSV evaluation sample on [Hugging Face](https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample) with 5 labeled hardware fault modes and strict \episode_id\ splits to prevent sliding-window leakage.
 - Numenta's [NAB](https://github.com/numenta/NAB)
 > NAB is a novel benchmark for evaluating algorithms for anomaly detection in streaming, real-time applications. It is comprised of over 50 labeled real-world and artificial timeseries data files plus a novel scoring mechanism designed for real-time applications.
 - Yahoo's [Webscope S5](https://webscope.sandbox.yahoo.com/catalog.php?datatype=s&did=70)
